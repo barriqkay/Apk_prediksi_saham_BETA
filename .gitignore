@@ -1,0 +1,89 @@
+# -----------------------------
+# Flutter / Dart
+# -----------------------------
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.idea/
+*.iml
+*.lock
+*.log
+*.tmp
+
+# Android
+*.apk
+*.aab
+*.gradle
+local.properties
+
+# iOS
+*.xcworkspace
+*.xcuserdatad
+Pods/
+
+# -----------------------------
+# Python / Flask Backend
+# -----------------------------
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Databases
+*.sqlite3
+*.db
+
+# -----------------------------
+# Model & Dataset (Large files)
+# -----------------------------
+*.h5
+*.pkl
+*.ckpt
+*.csv
+*.npz
+*.npy
+
+# Keep only the latest model for Railway
+!backend/stock_model.keras
+
+# -----------------------------
+# System / IDE
+# -----------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Railway / Deployment
+# -----------------------------
+!backend/procfile
+!requirements.txt
+!runtime.txt
+!Backend.py
+!train_realtime.py
+
+frontend/
+*.png
+*.jpg
+*.jpeg
+*.ico
+*.psd
+*.h5
+*.keras
+
