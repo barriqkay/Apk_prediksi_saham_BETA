@@ -1,6 +1,6 @@
 ---
 title: BackendStockFix
-emoji: 🌍
+emoji: 📈
 colorFrom: gray
 colorTo: red
 sdk: docker
